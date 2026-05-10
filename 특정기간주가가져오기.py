@@ -9,7 +9,7 @@ from openpyxl import load_workbook
 # ==========================================
 # [설정] 엑셀 셀 위치 및 API 키
 # ==========================================
-API_KEY = "4DE08B1B08A74F11A8B212A8CCD202631A2DC78C"     # 인증키
+API_KEY = "4DE08B1BC"     # 인증키
 FILE_NAME = "KRX1.xlsx"        # 파일명
 SHEET_NAME = "Sheet1"         # 시트명
 
